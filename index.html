@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E & J • DEC 2024 | Anniversary</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=EB+Garamond:ital,wght@0,400;1,400&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="dark">
+    <!-- Header Navigation -->
+    <header class="site-header">
+      <div class="logo">
+        <span class="material-symbols-outlined">favorite</span>
+        <span class="logo-text">E &amp; J • DEC 2024</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#beginning">The Beginning</a>
+        <a href="#milestones">Milestones</a>
+        <a href="#letter">Love Letter</a>
+      </nav>
+      <div class="header-actions">
+        <button
+          class="music-toggle"
+          id="music-toggle"
+          aria-label="Toggle music"
+        >
+          <span class="material-symbols-outlined">music_note</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Menu Drawer -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#beginning">The Beginning</a>
+      <a href="#milestones">Milestones</a>
+      <a href="#letter">Love Letter</a>
+    </div>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="petal-container" id="petal-container"></div>
+        <div class="hero-content">
+          <p class="eyebrow pulse">ESTABLISHED 2024</p>
+          <h1 class="hero-title">E &amp; J</h1>
+          <p class="hero-date">December 24, 2024</p>
+          <div class="divider"></div>
+          <h2 class="hero-subtitle">Forever starts here</h2>
+        </div>
+        <div class="hero-glow"></div>
+      </section>
+
+      <!-- Gallery Section -->
+      <section class="gallery" id="milestones">
+        <div class="section-head reveal">
+          <span class="eyebrow">COLLECTED MOMENTS</span>
+          <h3 class="section-title">Our Cinematic Journey</h3>
+        </div>
+        <div class="polaroid-grid reveal">
+          <figure class="polaroid tilt-left">
+            <div class="polaroid-img">
+              <img
+                src="./assets/images/gallery-1.jpg"
+                alt="Couple walking a quiet street at dawn"
+                class="grayscale"
+              />
+            </div>
+          </figure>
+          <figure class="polaroid tilt-right offset-down">
+            <div class="polaroid-img">
+              <img
+                src="./assets/images/gallery-2.jpg"
+                alt="Hands intertwined with an engagement ring"
+              />
+            </div>
+          </figure>
+          <figure class="polaroid tilt-left">
+            <div class="polaroid-img">
+              <img
+                src="./assets/images/gallery-3.jpg"
+                alt="Couple on a cliffside at twilight"
+              />
+            </div>
+          </figure>
+          <figure class="polaroid tilt-right offset-down-sm">
+            <div class="polaroid-img">
+              <img
+                src="./assets/images/gallery-4.jpg"
+                alt="Couple sharing wine by the fire"
+              />
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Countdown Section -->
+      <section class="countdown-section">
+        <div class="countdown-inner reveal">
+          <span class="eyebrow">UNTIL WE SAY I DO</span>
+          <div class="countdown-grid">
+            <div class="count-item">
+              <div class="count-box"><span id="years">00</span></div>
+              <span class="count-label">YEARS</span>
+            </div>
+            <div class="count-item">
+              <div class="count-box"><span id="months">00</span></div>
+              <span class="count-label">MONTHS</span>
+            </div>
+            <div class="count-item">
+              <div class="count-box"><span id="days">00</span></div>
+              <span class="count-label">DAYS</span>
+            </div>
+            <div class="count-item">
+              <div class="count-box"><span id="hours">00</span></div>
+              <span class="count-label">HOURS</span>
+            </div>
+            <div class="count-item">
+              <div class="count-box"><span id="minutes">00</span></div>
+              <span class="count-label">MINS</span>
+            </div>
+            <div class="count-item">
+              <div class="count-box"><span id="seconds">00</span></div>
+              <span class="count-label">SECS</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Timeline Section -->
+      <section class="timeline" id="beginning">
+        <div class="timeline-track">
+          <div class="timeline-line"></div>
+
+          <div class="timeline-event reveal">
+            <div class="event-side left">
+              <h4>The Beginning</h4>
+              <p class="event-date">September 14, 2018</p>
+            </div>
+            <div class="event-node">
+              <span class="material-symbols-outlined">favorite</span>
+            </div>
+            <div class="event-side right">
+              <p class="event-text">
+                The first spark in a crowded bookstore. A chance encounter that
+                rewrote our destinies forever.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-event reverse reveal">
+            <div class="event-side left">
+              <p class="event-text">
+                Endless coffee and conversation under the moonlit sky. The night
+                we realized "this is it."
+              </p>
+            </div>
+            <div class="event-node">
+              <span class="material-symbols-outlined">restaurant</span>
+            </div>
+            <div class="event-side right">
+              <h4>First Date</h4>
+              <p class="event-date">October 1, 2018</p>
+            </div>
+          </div>
+
+          <div class="timeline-event reveal">
+            <div class="event-side left">
+              <h4>The Proposal</h4>
+              <p class="event-date">December 24, 2023</p>
+            </div>
+            <div class="event-node">
+              <span class="material-symbols-outlined">diamond</span>
+            </div>
+            <div class="event-side right">
+              <p class="event-text">
+                Snow falling gently in the heart of the city. One question, one
+                answer, a lifetime of love ahead.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Love Letter Section -->
+      <section class="letter" id="letter">
+        <div class="parchment reveal">
+          <span class="material-symbols-outlined parchment-icon"
+            >history_edu</span
+          >
+          <div class="letter-head">
+            <span class="eyebrow">A PERSONAL VOW</span>
+            <h3 class="section-title">To My Forever</h3>
+          </div>
+          <div class="letter-body">
+            <p>
+              My love, as we stand on the threshold of our first major
+              anniversary, I find myself looking back at every small moment that
+              led us here. In the quiet mornings and the chaotic evenings, you
+              have been my constant, my calm, and my greatest adventure.
+            </p>
+            <p>
+              They say that home is not a place, but a person. For me, home has
+              always been wherever you are. Your laughter is the sound of my
+              favorite song, and your heart is the only map I'll ever need.
+            </p>
+            <p>
+              I promise to choose you every single day, to cherish our
+              yesterday, and to build a tomorrow that is even more beautiful
+              than we imagined.
+            </p>
+            <div class="signature">
+              <p class="sign-off">With Love, Always,</p>
+              <p class="sign-name">Ethan</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-logo">E &amp; J</div>
+      <div class="footer-note">With Love, Forever &amp; Always</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
